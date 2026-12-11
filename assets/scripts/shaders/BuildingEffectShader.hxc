@@ -21,7 +21,7 @@ class BuildingEffectShader extends FlxRuntimeShader
 
   function update(elapsed:Float):Void
   {
-    setAlpha(alphaShit + effectSpeed * elapsed);
+ #   setAlpha(alphaShit + effectSpeed * elapsed);
   }
 
   function reset()
